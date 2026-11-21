@@ -4083,6 +4083,36 @@
       "label": "Ven 11/12",
       "date": "Vendredi 11 décembre",
       "dateObj": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "sheet": "2026-12-14",
+      "label": "Lun 14/12",
+      "date": "Lundi 14 décembre",
+      "dateObj": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "sheet": "2026-12-15",
+      "label": "Mar 15/12",
+      "date": "Mardi 15 décembre",
+      "dateObj": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "sheet": "2026-12-16",
+      "label": "Mer 16/12",
+      "date": "Mercredi 16 décembre",
+      "dateObj": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "sheet": "2026-12-17",
+      "label": "Jeu 17/12",
+      "date": "Jeudi 17 décembre",
+      "dateObj": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "sheet": "2026-12-18",
+      "label": "Ven 18/12",
+      "date": "Vendredi 18 décembre",
+      "dateObj": "2026-12-18T00:00:00.000Z"
     }
   ],
   "equity_archive": [
@@ -4419,5 +4449,5 @@
       }
     }
   },
-  "last_updated": "2026-11-14T00:11:24.080379+00:00"
+  "last_updated": "2026-11-21T00:37:43.469419+00:00"
 }
